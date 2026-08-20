@@ -1,0 +1,16 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Generated at runtime
+history/history.json
+reports/*.pdf
+
+# Editor/OS
+.DS_Store
+.vscode/

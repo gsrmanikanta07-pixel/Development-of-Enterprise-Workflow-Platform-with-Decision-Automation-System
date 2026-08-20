@@ -1,0 +1,35 @@
+# Runs the AI Placement Portal as two services sharing one image:
+#   - web: Chainlit chat UI                -> http://localhost:8000
+#   - api: FastAPI REST layer + dashboard  -> http://localhost:8001/docs
+#          dashboard at                       http://localhost:8001/api/v1/dashboard
+#
+# Usage:
+#   cp .env.example .env   # then fill in GROQ_API_KEY / PLATFORM_API_KEY
+#   docker compose up --build
+
+services:
+  web:
+    build: .
+    image: placement-portal:latest
+    command: ["chainlit", "run", "app.py", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./history:/app/history
+    restart: unless-stopped
+
+  api:
+    build: .
+    image: placement-portal:latest
+    command: ["uvicorn", "api:app", "--host", "0.0.0.0", "--port", "8001"]
+    ports:
+      - "8001:8001"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./history:/app/history
+    restart: unless-stopped

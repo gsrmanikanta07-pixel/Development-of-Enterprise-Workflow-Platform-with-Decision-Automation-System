@@ -1,0 +1,41 @@
+[project]
+enable_thread_history = true
+session_timeout = 3600
+user_session_timeout = 1296000  # 15 days
+cache = false
+persist_user_env = false
+mask_user_env = false
+allow_origins = ["*"]
+
+[features]
+unsafe_allow_html = true
+latex = false
+user_message_markdown = true
+user_message_autoscroll = true
+assistant_message_autoscroll = true
+auto_tag_thread = true
+edit_message = true
+allow_thread_sharing = false
+favorites = false
+
+[features.spontaneous_file_upload]
+    enabled = true
+    accept = ["application/pdf", "image/png", "image/jpeg"]
+    max_files = 20
+
+[features.audio]
+    enabled = true
+    sample_rate = 24000
+    max_size_mb = 500
+
+[UI]
+name = "AI Placement Portal"
+confirm_new_chat = true
+default_sidebar_state = "open"
+cot = "full"
+alert_style = "classic"
+description = "AI Career Assistant for Campus Placements and Skill Gap Analysis"
+custom_css = "/public/custom.css"
+
+[meta]
+generated_by = "2.11.1"

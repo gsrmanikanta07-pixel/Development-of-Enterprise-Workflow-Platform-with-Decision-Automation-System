@@ -1,0 +1,33 @@
+{
+    "sampath": {
+        "name": "Sampath",
+        "branch": "CSE",
+        "year": "3rd Year",
+        "cgpa": 8.5,
+        "skills": [
+            "Python",
+            "Java",
+            "SQL"
+        ],
+        "target_role": "Software Engineer",
+        "projects": "Enterprise Workflow System",
+        "experience": "Not provided",
+        "certifications": "Not provided"
+    },
+    "siri": {
+        "name": "Siri",
+        "branch": "CSE",
+        "year": "3rd Year",
+        "cgpa": 8.0,
+        "skills": [
+            "Python",
+            "Java",
+            "SQL"
+        ],
+        "target_role": "Software Engineer",
+        "job_role": "Software Engineer",
+        "projects": "Not provided",
+        "experience": "Not provided",
+        "certifications": "Not provided"
+    }
+}

@@ -1,0 +1,31 @@
+# AI Frameworks & Orchestration
+langchain
+langchain-core
+langchain-groq
+langchain-google-genai
+langgraph
+chainlit
+
+# Data & Document Processing
+pypdf
+pdfplumber
+fpdf2
+
+# Visualization
+plotly
+
+# Vector Search / RAG
+chromadb
+requests
+
+# REST API Layer
+fastapi
+uvicorn[standard]
+
+# Voice I/O (mock interview)
+gTTS
+SpeechRecognition
+
+# Testing & Utilities
+pytest
+python-dotenv

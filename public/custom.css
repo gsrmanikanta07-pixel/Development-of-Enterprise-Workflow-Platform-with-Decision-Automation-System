@@ -1,0 +1,53 @@
+/* ============================================================
+   1. GEMINI-STYLE NATIVE LEFT SIDEBAR THEME
+   ============================================================ */
+
+/* Ensure the sidebar is fully visible and styled dark */
+#thread-history-sidebar,
+.cl-sidebar,
+[data-testid="thread-history"] {
+  display: flex !important;
+  visibility: visible !important;
+  background: #13151b !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Sidebar Thread Links */
+[data-testid="thread-history"] a,
+.cl-sidebar-item {
+  color: #c4c7c5 !important;
+  border-radius: 8px !important;
+  padding: 8px 12px !important;
+  font-size: 14px !important;
+  transition: background 0.15s ease-in-out !important;
+}
+
+[data-testid="thread-history"] a:hover,
+.cl-sidebar-item:hover {
+  background: #1e222b !important;
+  color: #ffffff !important;
+}
+
+/* Active Thread Highlight (like Gemini) */
+[data-testid="thread-history"] a[aria-current="page"],
+.cl-sidebar-item.active {
+  background: #282e3c !important;
+  color: #ffffff !important;
+  font-weight: 500 !important;
+}
+
+/* Hide default Chainlit logos */
+img[alt="logo"],
+img[alt="Chainlit"],
+header img[src*="logo"],
+a[href*="chainlit.io"] {
+  display: none !important;
+}
+
+/* Main chat container centering */
+main,
+.step-container,
+[data-testid="message-container"] {
+  max-width: 860px !important;
+  margin: 0 auto !important;
+}

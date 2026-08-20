@@ -1,0 +1,879 @@
+[
+    {
+        "company": "TCS",
+        "job_title": "Data Analyst",
+        "role": "Data Analyst",
+        "skills": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Data Analysis"
+        ],
+        "min_cgpa": 6.0,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "3.5-7 LPA",
+        "interview_rounds": [
+            "Online Assessment (Aptitude + Coding)",
+            "Technical Interview",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "SQL joins and subqueries",
+            "Basic Python scripting",
+            "Excel pivot tables",
+            "Data visualization basics"
+        ]
+    },
+    {
+        "company": "Infosys",
+        "job_title": "Systems Engineer",
+        "role": "Software Engineer",
+        "skills": [
+            "Java",
+            "SQL",
+            "Data Structures",
+            "OOP"
+        ],
+        "min_cgpa": 6.0,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "3.6-6.5 LPA",
+        "interview_rounds": [
+            "Online Assessment (Aptitude + Pseudocode)",
+            "Technical Interview",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "OOP concepts",
+            "Basic DSA (arrays, strings)",
+            "DBMS fundamentals",
+            "Puzzles"
+        ]
+    },
+    {
+        "company": "Wipro",
+        "job_title": "Project Engineer",
+        "role": "Software Engineer",
+        "skills": [
+            "Java",
+            "Python",
+            "SQL",
+            "Problem Solving"
+        ],
+        "min_cgpa": 6.0,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "3.5-6 LPA",
+        "interview_rounds": [
+            "National Talent Hunt (Online Test)",
+            "Technical + HR Interview"
+        ],
+        "common_topics": [
+            "Verbal & logical reasoning",
+            "Basic coding",
+            "Communication skills"
+        ]
+    },
+    {
+        "company": "Accenture",
+        "job_title": "Associate Software Engineer",
+        "role": "Software Engineer",
+        "skills": [
+            "Java",
+            "SQL",
+            "Cloud Basics",
+            "Communication"
+        ],
+        "min_cgpa": 6.5,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "4.5-8 LPA",
+        "interview_rounds": [
+            "Cognitive & Technical Assessment",
+            "Coding Round",
+            "Communication Assessment",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "Cognitive ability",
+            "Basic programming",
+            "Cloud fundamentals",
+            "Behavioral questions"
+        ]
+    },
+    {
+        "company": "Capgemini",
+        "job_title": "Analyst",
+        "role": "Software Engineer",
+        "skills": [
+            "Java",
+            "Python",
+            "SQL",
+            "Aptitude"
+        ],
+        "min_cgpa": 6.0,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "4-7.5 LPA",
+        "interview_rounds": [
+            "Pseudocode Test",
+            "Technical Interview",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "Pseudocode logic building",
+            "OOP",
+            "SQL queries"
+        ]
+    },
+    {
+        "company": "Cognizant",
+        "job_title": "Programmer Analyst",
+        "role": "Software Engineer",
+        "skills": [
+            "Java",
+            "SQL",
+            "Data Structures"
+        ],
+        "min_cgpa": 6.0,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "4-6.5 LPA",
+        "interview_rounds": [
+            "AMCAT-based Assessment",
+            "Technical Interview",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "Aptitude",
+            "Basic coding",
+            "DBMS",
+            "Communication"
+        ]
+    },
+    {
+        "company": "HCL Technologies",
+        "job_title": "Graduate Engineer Trainee",
+        "role": "Software Engineer",
+        "skills": [
+            "C",
+            "Java",
+            "SQL",
+            "Networking Basics"
+        ],
+        "min_cgpa": 6.0,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "3.5-6 LPA",
+        "interview_rounds": [
+            "Online Test",
+            "Technical Interview",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "C programming basics",
+            "Networking fundamentals",
+            "Aptitude"
+        ]
+    },
+    {
+        "company": "IBM",
+        "job_title": "Associate Software Developer",
+        "role": "Software Engineer",
+        "skills": [
+            "Java",
+            "Python",
+            "Cloud",
+            "Data Structures",
+            "Git"
+        ],
+        "min_cgpa": 7.0,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "5.5-9 LPA",
+        "interview_rounds": [
+            "Online Coding Test",
+            "Technical Interview (DSA + CS fundamentals)",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "DSA (arrays, linked lists, recursion)",
+            "Cloud computing basics",
+            "Git workflow",
+            "OS/DBMS fundamentals"
+        ]
+    },
+    {
+        "company": "Google",
+        "job_title": "Software Engineer (Entry Level)",
+        "role": "Software Engineer",
+        "skills": [
+            "Data Structures",
+            "Algorithms",
+            "System Design",
+            "Python",
+            "C++"
+        ],
+        "min_cgpa": 8.0,
+        "location": "India / Global",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "20-40 LPA",
+        "interview_rounds": [
+            "Online Coding Assessment",
+            "2-3 Technical Interviews (DSA + Problem Solving)",
+            "Googleyness/Behavioral Interview"
+        ],
+        "common_topics": [
+            "Advanced DSA (trees, graphs, DP)",
+            "Time/space complexity analysis",
+            "System design basics",
+            "Problem-solving approach"
+        ]
+    },
+    {
+        "company": "Microsoft",
+        "job_title": "Software Engineer I",
+        "role": "Software Engineer",
+        "skills": [
+            "Data Structures",
+            "Algorithms",
+            "C++",
+            "C#",
+            "System Design"
+        ],
+        "min_cgpa": 7.5,
+        "location": "India / Global",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "18-35 LPA",
+        "interview_rounds": [
+            "Online Assessment",
+            "2 Technical Interviews",
+            "Final/HM Interview"
+        ],
+        "common_topics": [
+            "DSA (trees, graphs, dynamic programming)",
+            "OOP design",
+            "System design fundamentals",
+            "Debugging problems"
+        ]
+    },
+    {
+        "company": "Amazon",
+        "job_title": "SDE-1",
+        "role": "Software Engineer",
+        "skills": [
+            "Data Structures",
+            "Algorithms",
+            "Java",
+            "System Design",
+            "AWS Basics"
+        ],
+        "min_cgpa": 7.5,
+        "location": "India / Global",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "20-38 LPA",
+        "interview_rounds": [
+            "Online Assessment (2 coding problems)",
+            "2-3 Technical Interviews",
+            "Bar Raiser Interview (Leadership Principles)"
+        ],
+        "common_topics": [
+            "DSA (arrays, trees, graphs, DP)",
+            "Leadership principles behavioral questions",
+            "Low-level design",
+            "AWS fundamentals"
+        ]
+    },
+    {
+        "company": "Adobe",
+        "job_title": "Member of Technical Staff",
+        "role": "Software Engineer",
+        "skills": [
+            "Data Structures",
+            "Algorithms",
+            "Java",
+            "C++",
+            "Web Technologies"
+        ],
+        "min_cgpa": 7.5,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "18-30 LPA",
+        "interview_rounds": [
+            "Online Coding Round",
+            "2 Technical Interviews",
+            "HR/Culture Fit Interview"
+        ],
+        "common_topics": [
+            "DSA (medium-hard)",
+            "OOP design",
+            "Web fundamentals",
+            "Puzzles"
+        ]
+    },
+    {
+        "company": "Flipkart",
+        "job_title": "SDE-1",
+        "role": "Software Engineer",
+        "skills": [
+            "Data Structures",
+            "Algorithms",
+            "Java",
+            "System Design",
+            "Databases"
+        ],
+        "min_cgpa": 7.0,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "16-28 LPA",
+        "interview_rounds": [
+            "Online Assessment",
+            "2 Technical Interviews",
+            "Hiring Manager Interview"
+        ],
+        "common_topics": [
+            "DSA (arrays, strings, trees)",
+            "Low-level design",
+            "Database fundamentals",
+            "Scalability basics"
+        ]
+    },
+    {
+        "company": "Swiggy",
+        "job_title": "SDE-1",
+        "role": "Software Engineer",
+        "skills": [
+            "Data Structures",
+            "Algorithms",
+            "Java",
+            "Python",
+            "APIs"
+        ],
+        "min_cgpa": 7.0,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "15-25 LPA",
+        "interview_rounds": [
+            "Online Coding Test",
+            "Technical Interviews (2)",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "DSA problems",
+            "REST API design",
+            "Database queries",
+            "Problem-solving"
+        ]
+    },
+    {
+        "company": "Zoho",
+        "job_title": "Member Technical Staff",
+        "role": "Software Engineer",
+        "skills": [
+            "C",
+            "Data Structures",
+            "Algorithms",
+            "Problem Solving"
+        ],
+        "min_cgpa": 6.5,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "6-12 LPA",
+        "interview_rounds": [
+            "Written Test (Aptitude + Coding)",
+            "Multiple Technical Interviews",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "Strong DSA fundamentals",
+            "C programming",
+            "Logical reasoning",
+            "Real-world problem solving"
+        ]
+    },
+    {
+        "company": "Deloitte",
+        "job_title": "Analyst - Technology Consulting",
+        "role": "Business Analyst",
+        "skills": [
+            "SQL",
+            "Excel",
+            "Communication",
+            "Business Analysis",
+            "Power BI"
+        ],
+        "min_cgpa": 6.5,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "6-10 LPA",
+        "interview_rounds": [
+            "Aptitude Test",
+            "Case Study Round",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "Case study analysis",
+            "SQL basics",
+            "Business communication",
+            "Consulting frameworks"
+        ]
+    },
+    {
+        "company": "EY (Ernst & Young)",
+        "job_title": "Business Consulting Analyst",
+        "role": "Business Analyst",
+        "skills": [
+            "Excel",
+            "SQL",
+            "Business Analysis",
+            "Communication",
+            "Power BI"
+        ],
+        "min_cgpa": 6.5,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "6-9 LPA",
+        "interview_rounds": [
+            "Aptitude & Group Discussion",
+            "Case Study Interview",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "Group discussion topics",
+            "Case study frameworks",
+            "Data interpretation",
+            "Communication skills"
+        ]
+    },
+    {
+        "company": "JPMorgan Chase",
+        "job_title": "Analyst - Technology",
+        "role": "Software Engineer",
+        "skills": [
+            "Java",
+            "Python",
+            "SQL",
+            "Data Structures",
+            "Finance Basics"
+        ],
+        "min_cgpa": 7.5,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "12-20 LPA",
+        "interview_rounds": [
+            "Online Coding Assessment",
+            "Technical Interview",
+            "HR + Superday Interview"
+        ],
+        "common_topics": [
+            "DSA fundamentals",
+            "SQL queries",
+            "Basic finance/markets knowledge",
+            "System design basics"
+        ]
+    },
+    {
+        "company": "Goldman Sachs",
+        "job_title": "Technology Analyst",
+        "role": "Software Engineer",
+        "skills": [
+            "Java",
+            "Python",
+            "Data Structures",
+            "System Design",
+            "SQL"
+        ],
+        "min_cgpa": 8.0,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "15-25 LPA",
+        "interview_rounds": [
+            "Online Assessment",
+            "2-3 Technical Interviews",
+            "HR/Culture Interview"
+        ],
+        "common_topics": [
+            "Advanced DSA",
+            "System design",
+            "SQL and databases",
+            "Behavioral/culture-fit questions"
+        ]
+    },
+    {
+        "company": "Oracle",
+        "job_title": "Applications Developer",
+        "role": "Software Engineer",
+        "skills": [
+            "Java",
+            "SQL",
+            "PL/SQL",
+            "Data Structures"
+        ],
+        "min_cgpa": 6.5,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "8-14 LPA",
+        "interview_rounds": [
+            "Online Test",
+            "Technical Interview",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "SQL and PL/SQL",
+            "DSA basics",
+            "Database internals",
+            "Java OOP"
+        ]
+    },
+    {
+        "company": "SAP Labs",
+        "job_title": "Associate Developer",
+        "role": "Software Engineer",
+        "skills": [
+            "Java",
+            "ABAP",
+            "SQL",
+            "Data Structures"
+        ],
+        "min_cgpa": 7.0,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "10-18 LPA",
+        "interview_rounds": [
+            "Online Coding Round",
+            "Technical Interview",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "DSA",
+            "Enterprise software concepts",
+            "SQL",
+            "OOP design"
+        ]
+    },
+    {
+        "company": "Salesforce",
+        "job_title": "Associate Software Engineer",
+        "role": "Software Engineer",
+        "skills": [
+            "Java",
+            "JavaScript",
+            "Data Structures",
+            "Cloud Basics"
+        ],
+        "min_cgpa": 7.5,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "15-24 LPA",
+        "interview_rounds": [
+            "Online Assessment",
+            "2 Technical Interviews",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "DSA (medium)",
+            "Cloud/SaaS fundamentals",
+            "JavaScript basics",
+            "OOP"
+        ]
+    },
+    {
+        "company": "Paytm",
+        "job_title": "SDE-1",
+        "role": "Software Engineer",
+        "skills": [
+            "Java",
+            "Python",
+            "Data Structures",
+            "APIs",
+            "SQL"
+        ],
+        "min_cgpa": 6.5,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "10-18 LPA",
+        "interview_rounds": [
+            "Online Coding Test",
+            "Technical Interviews (2)",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "DSA problems",
+            "REST API design",
+            "Payment systems basics",
+            "SQL"
+        ]
+    },
+    {
+        "company": "TCS",
+        "job_title": "Cybersecurity Analyst",
+        "role": "Cybersecurity Analyst",
+        "skills": [
+            "Networking",
+            "Linux",
+            "Security Fundamentals",
+            "SIEM"
+        ],
+        "min_cgpa": 6.5,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "4.5-8 LPA",
+        "interview_rounds": [
+            "Online Assessment",
+            "Technical Interview",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "Networking fundamentals (OSI, TCP/IP)",
+            "Linux basics",
+            "Common vulnerabilities (OWASP Top 10)",
+            "SIEM tools overview"
+        ]
+    },
+    {
+        "company": "Wipro",
+        "job_title": "Cloud Support Engineer",
+        "role": "Cloud Engineer",
+        "skills": [
+            "AWS",
+            "Linux",
+            "Networking",
+            "Docker"
+        ],
+        "min_cgpa": 6.0,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "4.5-8 LPA",
+        "interview_rounds": [
+            "Online Test",
+            "Technical Interview",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "AWS fundamentals (EC2, S3, IAM)",
+            "Linux command line",
+            "Basic networking",
+            "Containerization basics"
+        ]
+    },
+    {
+        "company": "Amazon Web Services (AWS)",
+        "job_title": "Cloud Support Associate",
+        "role": "Cloud Engineer",
+        "skills": [
+            "AWS",
+            "Linux",
+            "Networking",
+            "Troubleshooting"
+        ],
+        "min_cgpa": 6.5,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "6-12 LPA",
+        "interview_rounds": [
+            "Online Assessment",
+            "Technical Interview",
+            "Behavioral Interview (Leadership Principles)"
+        ],
+        "common_topics": [
+            "AWS core services",
+            "Networking troubleshooting",
+            "Linux administration",
+            "Customer-obsession behavioral questions"
+        ]
+    },
+    {
+        "company": "Infosys",
+        "job_title": "DevOps Engineer Trainee",
+        "role": "DevOps Engineer",
+        "skills": [
+            "Linux",
+            "Git",
+            "CI/CD",
+            "Docker",
+            "Cloud Basics"
+        ],
+        "min_cgpa": 6.5,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "5-9 LPA",
+        "interview_rounds": [
+            "Online Assessment",
+            "Technical Interview",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "CI/CD pipeline concepts",
+            "Git workflows",
+            "Docker basics",
+            "Linux scripting"
+        ]
+    },
+    {
+        "company": "Mu Sigma",
+        "job_title": "Decision Scientist Trainee",
+        "role": "Data Scientist",
+        "skills": [
+            "Python",
+            "Statistics",
+            "Machine Learning",
+            "SQL"
+        ],
+        "min_cgpa": 6.5,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "6.5-9 LPA",
+        "interview_rounds": [
+            "Aptitude + Case Study",
+            "Technical Interview (Stats + ML)",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "Statistics fundamentals",
+            "ML algorithm basics",
+            "Case study problem-solving",
+            "SQL queries"
+        ]
+    },
+    {
+        "company": "Fractal Analytics",
+        "job_title": "Data Scientist (Entry Level)",
+        "role": "Data Scientist",
+        "skills": [
+            "Python",
+            "Machine Learning",
+            "Statistics",
+            "SQL",
+            "Deep Learning"
+        ],
+        "min_cgpa": 7.0,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "8-14 LPA",
+        "interview_rounds": [
+            "Online Assessment (Stats + Coding)",
+            "Technical Interview",
+            "Case Study + HR Interview"
+        ],
+        "common_topics": [
+            "ML algorithms (regression, classification)",
+            "Statistics and probability",
+            "Python coding for data",
+            "Business case interpretation"
+        ]
+    },
+    {
+        "company": "Deloitte",
+        "job_title": "Data Analyst",
+        "role": "Data Analyst",
+        "skills": [
+            "SQL",
+            "Excel",
+            "Power BI",
+            "Data Analysis"
+        ],
+        "min_cgpa": 6.0,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "5-8 LPA",
+        "interview_rounds": [
+            "Aptitude Test",
+            "Technical Interview",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "SQL queries",
+            "Excel functions and pivot tables",
+            "Dashboarding with Power BI",
+            "Data interpretation"
+        ]
+    },
+    {
+        "company": "Freshworks",
+        "job_title": "Software Engineer - Frontend",
+        "role": "Web Developer",
+        "skills": [
+            "JavaScript",
+            "React",
+            "HTML",
+            "CSS",
+            "REST API"
+        ],
+        "min_cgpa": 6.5,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "8-14 LPA",
+        "interview_rounds": [
+            "Online Coding Test",
+            "Technical Interview (Frontend + DSA)",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "React fundamentals",
+            "JavaScript ES6+",
+            "REST API integration",
+            "CSS/responsive design"
+        ]
+    },
+    {
+        "company": "Razorpay",
+        "job_title": "Software Development Engineer",
+        "role": "Web Developer",
+        "skills": [
+            "Node.js",
+            "JavaScript",
+            "SQL",
+            "REST API",
+            "System Design"
+        ],
+        "min_cgpa": 7.0,
+        "location": "India",
+        "job_type": "Entry Level",
+        "hiring_status": "Available in project dataset",
+        "ctc_range": "12-20 LPA",
+        "interview_rounds": [
+            "Online Assessment",
+            "2 Technical Interviews",
+            "HR Interview"
+        ],
+        "common_topics": [
+            "Node.js backend design",
+            "API design and security",
+            "Database schema design",
+            "System design basics"
+        ]
+    }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "company": "TCS",
+    "job_title": "Data Analyst",
+    "role": "Data Analyst",
+    "skills": ["Python", "SQL", "Excel", "Power BI", "Data Analysis"],
+    "min_cgpa": 6.0,
+    "location": "India",
+    "job_type": "Entry Level",
+    "hiring_status": "Available in project dataset"
+  }
+]
