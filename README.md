@@ -157,3 +157,26 @@ Both share the `data/` and `history/` directories as volumes so
 student profiles and workflow history persist across restarts;
 mount those to persistent cloud storage (e.g. an EFS/Azure
 Files/Filestore volume) in a real cloud deployment.
+
+### One-click deploy to Render (student-project friendly)
+
+For a free, publicly-reachable link without managing your own
+cloud account, a `render.yaml` blueprint is included:
+
+1. Push this repo to GitHub (keep `.env` out of it — it's already
+   in `.gitignore`).
+2. Go to [dashboard.render.com](https://dashboard.render.com) →
+   **New → Blueprint** → select the repo.
+3. Render reads `render.yaml` and provisions two free web services:
+   - `placement-portal-ui` — the Chainlit chat UI
+   - `placement-portal-api` — the FastAPI layer + dashboard
+4. Fill in the requested secrets (`GOOGLE_API_KEY`, `GROQ_API_KEY`,
+   `PLATFORM_API_KEY`, `CHAINLIT_AUTH_SECRET`) in Render's own
+   secret store — never commit these.
+5. Click **Apply**. You'll get two public URLs, e.g.
+   `https://placement-portal-ui.onrender.com` and
+   `https://placement-portal-api.onrender.com/docs`.
+
+Note: Render's free tier sleeps after ~15 minutes of inactivity
+and takes 30–60s to wake on the next request — fine for a demo or
+viva, not for 24/7 uptime. Upgrade the plan later for always-on.
